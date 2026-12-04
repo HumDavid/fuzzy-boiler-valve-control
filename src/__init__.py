@@ -1,0 +1,1 @@
+"""Pacote principal: modelagem da planta e motor de inferência fuzzy."""

@@ -1,0 +1,1 @@
+"""Utilitários: E/S, métricas, grades e gráficos."""

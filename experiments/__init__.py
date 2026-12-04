@@ -1,0 +1,1 @@
+"""Experimentos (itens a–j do enunciado)."""
